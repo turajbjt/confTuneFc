@@ -18,6 +18,9 @@ Requires:       python3 >= 3.9
 Requires:       python3-pyqt6
 Recommends:     tuned
 Recommends:     systemd-udev
+Recommends:     polkit
+Recommends:     smartmontools
+Recommends:     gamemode
 
 %define dist %{nil}
 %define __os_install_post %{nil}
